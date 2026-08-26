@@ -1,0 +1,8 @@
+{
+  "name": "Tien Physics Clone",
+  "description": "A clone of the Tien Physics landing page built with React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
